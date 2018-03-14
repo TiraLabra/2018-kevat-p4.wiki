@@ -54,7 +54,7 @@
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
 
-# LOPULLINEN PALAUTUS perjantaina 11.4. klo 23.59
+# LOPULLINEN PALAUTUS perjantaina 11.5. klo 23.59
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
