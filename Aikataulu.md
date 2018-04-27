@@ -55,6 +55,11 @@
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
 
+# Demo 7.5. 12-14:
+
+* Exactumin luokassa C220
+* Lyhyt ~5-7 minuuttinen esitys ja mahdollisiin kysymyksiin vastailu
+
 # LOPULLINEN PALAUTUS perjantaina 11.5. klo 23.59
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
